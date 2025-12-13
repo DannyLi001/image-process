@@ -26,7 +26,7 @@ To evaluate the ECM output, run:
 ```bash
 python evaluate_new.py --images_path1 dataset/ground_truth --images_path2 dataset/ECM_output/exposure_correction_experiment/test_100/images --metric SSIM
 ```
-Here is how we finetune the pretrained model:
+Here is how we finetune the pretrained model with our own images in dataset/train:
 
 ```bash
 python train.py \
