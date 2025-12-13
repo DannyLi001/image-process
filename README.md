@@ -1,29 +1,12 @@
 # Image Processing
 
-## Image Deblurring: Wiener Filter & MPRNet
-
-This repository contains two implementations for image deblurring:
-
-- **Wiener Filter baseline** (`./wiener/wiener.py`)
-- **MPRNet deep learning model** (`./mprnet/demo_cpu.py`)
-
-Both scripts can be run directly.
-
-### Image Deblurring: Evaluation
-
-To evaluate the SSIM for both methods:
-
-- **Wiener Filter baseline** (`./wiener/eval.py`)
-- **MPRNet deep learning model** (`./mprnet/samples/eval.py`)
-
-Both scripts can be run directly.
 
 ## Image Exposure Correction: CLAHE & ECM
 
 Two implementation for exposure adjustment:
 
-- **CLAHE** (`./clahe/clahe.py`)
-- **ECM model** (`./ecm/ECM`)
+- **CLAHE** (`./exposure/CLAHE/clahe.py`)
+- **ECM model** (`./exposure/ECM/ECM`)
 
 To execute the CLAHE, open your terminal and run:
 
@@ -31,7 +14,7 @@ To execute the CLAHE, open your terminal and run:
 python clahe.py
 ```
 
-Remember to change the date path in the script before execution!
+Remember to change the data path in the script before execution!
 
 To test the ECM, open your terminal and run:
 
@@ -68,7 +51,27 @@ python train.py \
   --netG global \
   --ngf 64 \
   --n_downsample_global 4 \
-  --n_blocks_global 9
 ```
+
+There is also a README from the ECM github repo I cite, with the link to download the pretrained model I used.
+
+## Image Deblurring: Wiener Filter & MPRNet
+
+This repository contains two implementations for image deblurring:
+
+- **Wiener Filter baseline** (`./deblur/wiener/wiener.py`)
+- **MPRNet deep learning model** (`./deblur/mprnet/demo_cpu.py`)
+
+Both scripts can be run directly.
+
+### Image Deblurring: Evaluation
+
+To evaluate the SSIM for both methods:
+
+- **Wiener Filter baseline** (`./deblur/wiener/eval.py`)
+- **MPRNet deep learning model** (`./deblur/mprnet/samples/eval.py`)
+
+Both scripts can be run directly.
+
 
 ---
