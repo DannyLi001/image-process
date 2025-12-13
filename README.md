@@ -29,6 +29,7 @@ To execute the CLAHE, open your terminal and run:
 
 ```bash
 python clahe.py
+```
 
 Remember to change the date path in the script before execution!
 
@@ -36,12 +37,12 @@ To test the ECM, open your terminal and run:
 
 ```bash
 python test.py --ntest 1000 --results_dir "dataset/ECM_output" --checkpoints_dir checkpoints --name exposure_correction_experiment --loadSize 640 --fineSize 640 --dataroot "dataset" --dir_A input --no_flip --label_nc 3 --how_many 1000 --phase_test_type test_all --which_epoch 100 --netG global --ngf 64 --n_downsample_global 4 --n_blocks_global 9 --batchSize 1
-
+```
 To evaluate the ECM output, run:
 
 ```bash
 python evaluate_new.py --images_path1 dataset/ground_truth --images_path2 dataset/ECM_output/exposure_correction_experiment/test_100/images --metric SSIM
-
+```
 Here is how we finetune the pretrained model:
 
 ```bash
@@ -68,6 +69,6 @@ python train.py \
   --ngf 64 \
   --n_downsample_global 4 \
   --n_blocks_global 9
-
+```
 
 ---
