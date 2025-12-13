@@ -64,6 +64,12 @@ This repository contains two implementations for image deblurring:
 
 Both scripts can be run directly.
 
+Train the MPR-Net model with default arguments by running
+
+```
+python train.py
+```
+
 ### Image Deblurring: Evaluation
 
 To evaluate the SSIM for both methods:
