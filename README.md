@@ -4,8 +4,17 @@
 
 This repository contains two implementations for image deblurring:
 
-- **Wiener Filter baseline** (`wiener.py`)
-- **MPRNet deep learning model** (`demo_cpu.py`)
+- **Wiener Filter baseline** (`./wiener/wiener.py`)
+- **MPRNet deep learning model** (`./mprnet/demo_cpu.py`)
+
+Both scripts can be run directly.
+
+### Image Deblurring: Evaluation
+
+To evaluate the SSIM for both methods:
+
+- **Wiener Filter baseline** (`./wiener/eval.py`)
+- **MPRNet deep learning model** (`./mprnet/samples/eval.py`)
 
 Both scripts can be run directly.
 
