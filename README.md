@@ -18,4 +18,14 @@ To evaluate the SSIM for both methods:
 
 Both scripts can be run directly.
 
+## Image Exposure Correction: CLAHE & ECM
+
+Two implementation for exposure adjustment:
+
+- **CLAHE** (`./clahe/clahe.py`)
+- **ECM model** (`./ecm/ECM`)
+
+
+
+
 ---
