@@ -53,7 +53,7 @@ python train.py \
   --n_downsample_global 4 \
 ```
 
-There is also a README from the ECM github repo I cite, with the link to download the pretrained model I used.
+There is also a ECM/ECM/README.md from the ECM github repo I cite, with the link to download the pretrained model I used.
 
 ## Image Deblurring: Wiener Filter & MPRNet
 
